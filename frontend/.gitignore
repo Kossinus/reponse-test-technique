@@ -1,0 +1,86 @@
+# =========================
+# Dépendances
+# =========================
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# =========================
+# Build & compilation
+# =========================
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# =========================
+# Variables d'environnement & secrets
+# Ne jamais committer de clés API (Unsplash, etc.)
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# =========================
+# Logs & debug
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+lerna-debug.log*
+
+# =========================
+# Tests & couverture
+# =========================
+coverage/
+.nyc_output/
+*.lcov
+.jest/
+
+# =========================
+# IDE & éditeurs
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# =========================
+# OS
+# =========================
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Cache & temporaires
+# =========================
+.cache/
+.temp/
+tmp/
+temp/
+*.tmp
+.turbo/
+
+# =========================
+# Optionnel (décommenter si besoin)
+# =========================
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

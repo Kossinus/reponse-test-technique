@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tests & coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# IDE & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Prisma
+# (schema.prisma et migrations sont versionnés ; pas les fichiers générés)
+# Le client Prisma est généré dans node_modules/@prisma/client
+
+# Fichiers temporaires
+tmp/
+temp/
+*.tmp
+.cache/
+
+# Fichiers uploadés (si stockage local un jour)
+uploads/
+
+# Lockfiles optionnels (décommenter si vous ne versionnez pas le lockfile)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

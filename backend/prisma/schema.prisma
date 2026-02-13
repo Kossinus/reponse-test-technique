@@ -1,0 +1,35 @@
+// Prisma schema - PostgreSQL
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          String   @id @default(cuid())
+  firstName   String   @map("first_name")
+  lastName    String   @map("last_name")
+  birthDate   DateTime @map("birth_date")
+  city        String
+  country     String   // code ISO2
+  avatar      String?
+  company     String?
+  jobPosition String?  @map("job_position")
+  mobile      String?
+  username    String   @unique
+  email       String   @unique
+  passwordHash String @map("password_hash")
+  role        Role     @default(user)
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}
+
+enum Role {
+  admin
+  user
+}
